@@ -60,7 +60,7 @@ export const projects: Project[] = [
       "Identidad visual propia",
       "Acceso directo a sus perfiles profesionales",
     ],
-    websiteUrl: "https://joseacostportfolio-l0t2x1xng-jose15-a7aa.vercel.app/",
+    websiteUrl: "https://joseacostportfolio.vercel.app/",
   },
   {
     slug: "facturas-muji",
