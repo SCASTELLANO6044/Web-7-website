@@ -17,6 +17,7 @@ export function PortfolioGrid() {
     const [active, setActive] = useState(all);
     const shown =
         active === all ? projects : projects.filter((p) => p.category === active);
+    const isFullWidth = (index: number) => active !== all || index % 3 === 0;
     return (
         <>
             <div className="mb-12 flex flex-wrap gap-2">
@@ -44,12 +45,12 @@ export function PortfolioGrid() {
             <div className="grid gap-x-5 gap-y-12 md:grid-cols-2">
                 {shown.map((project, index) => (
                     <Link
-                        className={`group block ${index % 3 === 0 ? "md:col-span-2" : ""}`}
+                        className={`group block ${isFullWidth(index) ? "md:col-span-2" : ""}`}
                         href={locale === "es" ? `/portfolio/${project.slug}` : `/${locale}/portfolio/${project.slug}`}
                         key={project.slug}
                     >
                         <div
-                            className={`relative overflow-hidden bg-white/5 ${index % 3 === 0 ? "aspect-[1.8/1]" : "aspect-[1.15/1]"}`}
+                            className={`relative overflow-hidden bg-white/5 ${isFullWidth(index) ? "aspect-[1.8/1]" : "aspect-[1.15/1]"}`}
                         >
                             <Image
                                 src={project.image}

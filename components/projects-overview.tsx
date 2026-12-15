@@ -10,7 +10,7 @@ import { MoveUpRight, ArrowUpRight } from "lucide-react";
 export function ProjectsOverview() {
     const locale = useLocale();
     const t = useTranslations("Home");
-    const projects = getProjects(locale as Locale);
+    const projects = getProjects(locale as Locale).filter((project) => project.websiteUrl);
     const localize = (href: string) => (locale === "es" ? href : `/${locale}${href}`);
     return (
         <section className="px-5 py-24 md:px-8 md:py-36">
@@ -28,8 +28,8 @@ export function ProjectsOverview() {
               {t("allWork")} ↗
             </Link>
           </Reveal>
-          <div className="grid gap-5 md:grid-cols-3">
-            {projects.slice(0, 3).map((project, index) => (
+          <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+            {projects.map((project, index) => (
               <Reveal
                 key={project.slug}
                 delay={index * 0.06}
@@ -46,7 +46,7 @@ export function ProjectsOverview() {
                         alt={project.title}
                         fill
                         className="project-image object-cover"
-                        sizes="(min-width: 768px) 33vw, 100vw"
+                        sizes="(min-width: 1280px) 25vw, (min-width: 768px) 50vw, 100vw"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
                       <span className="absolute left-4 top-4 rounded-full bg-[#f3efe8] px-3 py-1 text-[10px] uppercase tracking-wider text-[#090909]">

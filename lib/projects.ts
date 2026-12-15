@@ -1,6 +1,7 @@
 import type { StaticImageData } from "next/image";
 import goodMealsHero from "@/assets/portfolio/goodmeals/goodmeals-hero.png";
 import joseAcostaHero from "@/assets/portfolio/jose-acosta/jose-acosta-hero.png";
+import sergioCastellanoHero from "@/assets/portfolio/sergio-castellano/sergio-castellano-hero.webp";
 import facturasMujiHero from "@/assets/portfolio/facturas-muji/facturas.png";
 import type { Locale } from "@/lib/locale";
 
@@ -61,6 +62,27 @@ export const projects: Project[] = [
       "Acceso directo a sus perfiles profesionales",
     ],
     websiteUrl: "https://joseacostportfolio.vercel.app/",
+  },
+  {
+    slug: "sergio-castellano",
+    title: "Sergio Castellano",
+    category: "Portfolio personal",
+    description:
+      "Una galería 3D para explorar los proyectos de Sergio Castellano, ingeniero de software de Web7.",
+    image: sergioCastellanoHero,
+    year: "En línea",
+    services: ["Diseño web", "Desarrollo", "Portfolio personal"],
+    technologies: ["Next.js", "TypeScript", "CSS 3D", "Vercel"],
+    challenge:
+      "Reunir sitios web, aplicaciones de escritorio y herramientas de desarrollo en un mismo espacio sin perder de vista lo que hace cada proyecto.",
+    solution:
+      "Cada imagen de la galería abre la ficha de un proyecto. Quien busque un trabajo concreto puede ir directamente al índice.",
+    results: [
+      "Galería interactiva con opción de pausar el movimiento",
+      "Índice de proyectos",
+      "Acceso al perfil de Sergio y a sus datos de contacto",
+    ],
+    websiteUrl: "https://sergio-castellano-portfolio.vercel.app/",
   },
   {
     slug: "facturas-muji",
@@ -202,6 +224,14 @@ const englishProjects: Record<string, Partial<Project>> = {
     solution: "A monochrome presentation with oversized typography, an abstract background and navigation to his work, profile and contact information.",
     results: ["Published personal portfolio", "Distinctive visual identity", "Direct access to his professional profiles"],
   },
+  "sergio-castellano": {
+    category: "Personal portfolio", year: "Live",
+    description: "A 3D gallery of projects by Sergio Castellano, a software engineer at Web7.",
+    services: ["Web design", "Development", "Personal portfolio"],
+    challenge: "Bring websites, desktop apps and developer tools together while making it clear what each project does.",
+    solution: "Each image in the gallery opens a project page. Visitors looking for a specific piece of work can go straight to the index.",
+    results: ["Interactive gallery with a pause control", "Project index", "Links to Sergio’s profile and contact details"],
+  },
   "facturas-muji": {
     category: "Productivity tools", description: "A tool for organising files with consistent names and sequential numbering.", year: "Live",
     services: ["Product design", "UI/UX", "Web development"], challenge: "Simplify the repetitive task of renaming files and maintain a clear naming sequence.",
@@ -250,6 +280,14 @@ const frenchProjects: Record<string, Partial<Project>> = {
     solution: "Une présentation monochrome avec une typographie grand format, un fond abstrait et une navigation vers son travail, son profil et ses coordonnées.",
     results: ["Portfolio personnel publié", "Identité visuelle singulière", "Accès direct à ses profils professionnels"],
   },
+  "sergio-castellano": {
+    category: "Portfolio personnel", year: "En ligne",
+    description: "Une galerie 3D pour découvrir les projets de Sergio Castellano, ingénieur logiciel chez Web7.",
+    services: ["Conception web", "Développement", "Portfolio personnel"],
+    challenge: "Réunir des sites web, des applications de bureau et des outils de développement tout en montrant à quoi sert chaque projet.",
+    solution: "Chaque image de la galerie ouvre la fiche d’un projet. Un index permet de retrouver directement un projet précis.",
+    results: ["Galerie interactive avec commande de pause", "Index des projets", "Accès au profil et aux coordonnées de Sergio"],
+  },
   "facturas-muji": {
     category: "Outils de productivité", description: "Un outil pour organiser les fichiers avec des noms cohérents et une numérotation séquentielle.", year: "En ligne",
     services: ["Design produit", "UI/UX", "Développement web"], challenge: "Simplifier la tâche répétitive de renommer les fichiers et conserver une séquence de noms claire.",
@@ -288,6 +326,14 @@ const frenchServices = [
 const czechProjects: Record<string, Partial<Project>> = {
   "good-meals": { category: "Gastronomie a pohostinství", description: "Digitální domov pro nový způsob, jak se dobře stravovat.", services: ["Webový design", "Vývoj", "Integrace značky"], challenge: "Proměnit gastronomický koncept v jasný a poutavý digitální zážitek.", solution: "Spojili jsme osobitý vizuální design s jednoduchou strukturou obsahu, která staví produkt a výzvu k akci do popředí.", results: ["Osobitá digitální prezentace", "Zážitek optimalizovaný pro mobil", "Jasnější cesta ke konverzi"] },
   "jose-acosta": { category: "Osobní portfolio", description: "Portfolio Josého Acosty, softwarového vývojáře a člena našeho týmu.", year: "Online", services: ["Webový design", "Vývoj", "Osobní portfolio"], challenge: "Představit Josého práci a osobnost v osobním prostoru věnovaném kódu, designu a interakci.", solution: "Černobílá prezentace s velkoformátovou typografií, abstraktním pozadím a navigací k jeho práci, profilu a kontaktu.", results: ["Zveřejněné osobní portfolio", "Osobitá vizuální identita", "Přímý přístup k profesním profilům"] },
+  "sergio-castellano": {
+    category: "Osobní portfolio", year: "Online",
+    description: "3D galerie projektů Sergia Castellana, softwarového inženýra z týmu Web7.",
+    services: ["Webový design", "Vývoj", "Osobní portfolio"],
+    challenge: "Představit na jednom místě weby, desktopové aplikace i vývojářské nástroje a ukázat, k čemu každý projekt slouží.",
+    solution: "Každý obrázek v galerii otevře stránku projektu. Konkrétní práci si návštěvníci mohou vyhledat přímo v seznamu projektů.",
+    results: ["Interaktivní galerie s možností pozastavit pohyb", "Seznam projektů", "Odkazy na Sergiův profil a kontaktní údaje"],
+  },
   "facturas-muji": { category: "Nástroje pro produktivitu", description: "Nástroj pro organizaci souborů s jednotnými názvy a postupným číslováním.", year: "Online", services: ["Produktový design", "UI/UX", "Vývoj webu"], challenge: "Zjednodušit opakované přejmenovávání souborů a zachovat přehlednou posloupnost názvů.", solution: "Přehledné rozhraní pro výběr složky, nastavení předpony a číslování a kontrolu nových názvů před použitím změn.", results: ["Nastavitelný formát názvů", "Postupné číslování s úvodními nulami", "Náhled změn"] },
   "aera-health": { category: "Zdraví", description: "Přívětivý digitální zdravotnický zážitek navržený pro budování důvěry.", year: "Koncept", services: ["UX výzkum", "Produktový design", "Vývoj"], challenge: "Učinit složitý zdravotnický proces jasným, bezpečným a snadno sledovatelným.", solution: "Klidný vizuální systém s přístupnými interakcemi a přímými cestami k pomoci.", results: ["Přístupný design", "Větší jasnost", "Zážitek založený na důvěře"] },
   "form-athletics": { category: "Fitness", description: "Výkonná energie pro komunitu zaměřenou na pohyb.", year: "Koncept", services: ["Integrace značky", "E-commerce UX", "Vývoj"], challenge: "Udržet energii sportovní značky, aniž by se při nákupu ztratila jasnost.", solution: "Dynamický obchod s jasnou hierarchií produktů a obsahem, který vyjadřuje rychlost.", results: ["Silnější identita", "UX zaměřené na konverze", "Rychlé načítání na mobilu"] },
