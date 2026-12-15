@@ -1,5 +1,6 @@
 import { translatedMetadata } from "@/lib/seo";
 import { PortfolioGrid } from "./portfolio-grid";
+import { projects } from "@/lib/projects";
 import { HeroAlternative } from "@/components/hero-alternative";
 import { getTranslations } from "next-intl/server";
 
@@ -13,7 +14,7 @@ export default async function Portfolio() {
             <div className="mx-auto max-w-[1540px]">
                 
                 <HeroAlternative 
-                    text1={t("eyebrow")}
+                    text1={t("eyebrow").replace(/\d+$/, String(projects.length).padStart(2, "0"))}
                     text2={t("title")}
                     text3={t("outline")}
                     text4={t("description")}
